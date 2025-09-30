@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الماسح الاهتزازي الذكي - حل آلي لضمان الجودة في الألواح الشمسية</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <img src="photo_2025-09-30_19-14-14.jpg" alt="الماسح الذكي" class="brand-icon">
+                <span>صدى</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#hero" class="nav-link">الرئيسية</a></li>
+                <li><a href="#challenge" class="nav-link">التحدي التشغيلي</a></li>
+                <li><a href="#solution" class="nav-link">الحل الآلي</a></li>
+                <li><a href="#technical" class="nav-link">المواصفات التقنية</a></li>
+                <li><a href="#efficiency" class="nav-link">الكفاءة والتوفير</a></li>
+                <li><a href="#integration" class="nav-link">سهولة الدمج</a></li>
+                <li><a href="#contact" class="nav-link">طلب عرض فني</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="hero" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">أتمتة فحص الجودة: دقة متناهية وسرعة فورية</h1>
+                    <p class="hero-subtitle">الماسح الاهتزازي الذكي: نظام مُصمم للكشف الآلي عن الشقوق الدقيقة وعيوب
+                        الخلايا في خط الإنتاج الصناعي.</p>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number" data-target="98">0</span>
+                            <span class="stat-label">% استمرارية التشغيل</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-target="85">0</span>
+                            <span class="stat-label">% دقة كشف العيوب</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-target="3900">0</span>
+                            <span class="stat-label">ر.س (سعر التكلفة)</span>
+                        </div>
+                    </div>
+                    <div class="hero-cta">
+                        <button class="btn btn--primary btn--lg" onclick="scrollToSection('contact')">طلب عرض
+                            فني</button>
+                        <button class="btn btn--outline btn--lg" onclick="scrollToSection('solution')">اكتشف
+                            الأتمتة</button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="photo_2025-09-30_22-24-39.jpg" alt="الماسح الاهتزازي الذكي" class="hero-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="challenge" class="section section--primary">
+        <div class="container">
+            <h2 class="section-title">التحدي التشغيلي الحالي</h2>
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <div class="problem-icon">📉</div>
+                    <h3>انخفاض دقة الكشف</h3>
+                    <p>الاعتماد على الفحص البصري اليدوي يؤدي إلى **نسبة خطأ بشرية مرتفعة** في كشف الشقوق الميكرونية.</p>
+                    <div class="problem-cost">نسبة خطأ متزايدة</div>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">👤</div>
+                    <h3>تكلفة العمالة المتخصصة</h3>
+                    <p>الحاجة إلى فنيين مدربين للفحص (EL/Thermal) يُزيد من **التكلفة التشغيلية** وعبء التدريب.</p>
+                    <div class="problem-cost">تكلفة عمل مرتفعة</div>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">🚧</div>
+                    <h3>تعطيل سير الإنتاج</h3>
+                    <p>طرق الفحص التقليدية تتطلب إيقاف خطوط الإنتاج أو إجراء اختبارات طويلة، مما يقلل **كفاءة الخط**.
+                    </p>
+                    <div class="problem-cost">تأخير في التسليم</div>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">⏳</div>
+                    <h3>وقت اختبار طويل</h3>
+                    <p>الاختبارات التقليدية مكلفة وتستغرق وقتاً، مما يتعارض مع متطلبات **الإنتاج المستمر**.</p>
+                    <div class="problem-cost">بطء في النتائج</div>
+                </div>
+            </div>
+
+            <div class="problem-visual">
+                <h3>مقارنة التكلفة الرأسمالية (Capital Cost)</h3>
+                <div class="chart-container" style="position: relative; height: 300px;">
+                    <canvas id="problemCostChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="solution" class="section">
+        <div class="container">
+            <h2 class="section-title">الحل الآلي: الماسح الاهتزازي الذكي</h2>
+            <div class="solution-content">
+                <div class="solution-description">
+                    <h3>نظام فحص آلي دقيق</h3>
+                    <p>تقنية قياس الاهتزازات الصناعية تتيح أتمتة كاملة لعملية الفحص. يعتمد النظام على خوارزميات تحليل
+                        بصمة الاهتزاز التي لا تتأثر بالعامل البشري، مما يضمن دقة واستمرارية فائقة.</p>
+
+                    <div class="solution-benefits">
+                        <div class="benefit">
+                            <div class="benefit-icon">✅</div>
+                            <div class="benefit-content">
+                                <h4>دقة كشف عالية (85%)</h4>
+                                <p>كشف العيوب الداخلية والشقوق الدقيقة بكفاءة تنافس الحلول البصرية المعقدة.</p>
+                            </div>
+                        </div>
+                        <div class="benefit">
+                            <div class="benefit-icon">⚡</div>
+                            <div class="benefit-content">
+                                <h4>بساطة واجهة الاستخدام</h4>
+                                <p>واجهة 'OK/DEFECT' فورية وبسيطة على شاشة صناعية، لا تتطلب أي تدريب معقد.</p>
+                            </div>
+                        </div>
+                        <div class="benefit">
+                            <div class="benefit-icon">⚙️</div>
+                            <div class="benefit-content">
+                                <h4>أتمتة كاملة وموثوقة</h4>
+                                <p>عملية فحص مؤتمتة بنسبة 100%، تقضي على نسبة الخطأ البشري وتضمن استمرارية الجودة.</p>
+                            </div>
+                        </div>
+                        <div class="benefit">
+                            <div class="benefit-icon">🏭</div>
+                            <div class="benefit-content">
+                                <h4>تدفق إنتاجي مستمر</h4>
+                                <p>يعمل بشكل متسلسل ضمن خطوط الإنتاج دون الحاجة لإيقافها أو عزل الألواح.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="solution-image">
+                    <img src="hhh.jpg" alt="مكونات النظام" class="solution-img">
+                    <div class="solution-stats">
+                        <div class="solution-stat">
+                            <span class="stat-value">3,900 ر.س</span>
+                            <span class="stat-desc">تكلفة التصنيع الأساسية</span>
+                        </div>
+                        <div class="solution-stat">
+                            <span class="stat-value">3,900 ر.س</span>
+                            <span class="stat-desc">سعر البيع للشركة</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="technical" class="section section--secondary">
+        <div class="container">
+            <h2 class="section-title">المواصفات التقنية والمكونات الصناعية</h2>
+
+            <div class="tech-principle">
+                <h3>مبدأ التشغيل والتحليل</h3>
+                <div class="principle-steps">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h4>وحدة التحفيز الصناعية</h4>
+                            <p>مُحفز دقيق لضمان قوة نقر ثابتة ومحكومة عبر كافة الألواح.</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h4>حساس الاهتزاز الدقيق</h4>
+                            <p>حساس صناعي يجمع بيانات الاهتزاز والتسارع بكفاءة عالية.</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h4>خوارزمية الذكاء الاصطناعي (AI)</h4>
+                            <p>وحدة تحكم صناعية تحلل "بصمة الاهتزاز" لتحديد العيوب في أجزاء من الثانية.</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h4>النتائج والدمج</h4>
+                            <p>إخراج رقمي فوري (Digital Output) قابل للدمج مع نظام التحكم المركزي (PLC).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="components-section">
+                <h3>مكونات النظام المخصص للمصانع</h3>
+                <div class="components-grid">
+                    <div class="component-card">
+                        <div class="component-image">
+                            <img src="https://pplx-res.cloudinary.com/image/upload/v1755825697/pplx_project_search_images/16aed25ffca3aab6aaa534f51c5024c5b137515c.png"
+                                alt="Industrial MCU">
+                        </div>
+                        <h4>وحدة تحكم صناعية (MCU)</h4>
+                        <p>بنية معالجة قوية وموثوقة لتحليل الخوارزميات بسرعة.</p>
+                        <span class="component-cost">450 ر.س</span>
+                    </div>
+                    <div class="component-card">
+                        <div class="component-image">
+                            <img src="https://pplx-res.cloudinary.com/image/upload/v1759231669/pplx_project_search_images/a4438dce04e1870dfd26074d3d5ef91dded3a9bb.png"
+                                alt="Industrial Accelerometer">
+                        </div>
+                        <h4>حساس اهتزاز صناعي</h4>
+                        <p>أقصى دقة في قياس الاهتزازات لضمان موثوقية الكشف.</p>
+                        <span class="component-cost">1,500 ر.س</span>
+                    </div>
+                    <div class="component-card">
+                        <div class="component-image">
+                            <div class="component-placeholder">ACTUATOR</div>
+                        </div>
+                        <h4>مُحفز دقيق صناعي</h4>
+                        <p>نظام نقر محكوم ودائم (Solenoid) للاستخدام المستمر.</p>
+                        <span class="component-cost">750 ر.س</span>
+                    </div>
+                    <div class="component-card">
+                        <div class="component-image">
+                            <div class="component-placeholder">LCD</div>
+                        </div>
+                        <h4>شاشة وهيكل IP67</h4>
+                        <p>هيكل مقاوم للظروف الصناعية وشاشة عرض نتائج واضحة.</p>
+                        <span class="component-cost">1,200 ر.س</span>
+                    </div>
+                    <div class="component-card">
+                        <div class="component-image">
+                            <div class="component-placeholder">+</div>
+                        </div>
+                        <h4>إجمالي تكلفة المكونات</h4>
+                        <p>شاملة للوحة الدوائر المطبوعة (PCB) والأسلاك الصناعية.</p>
+                        <span class="component-cost">3,900 ر.س</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="efficiency" class="section">
+        <div class="container">
+            <h2 class="section-title">الكفاءة وتوفير التكلفة التشغيلية (TCO)</h2>
+
+            <div class="financial-overview">
+                <div class="financial-cards">
+                    <div class="fin-card">
+                        <h3>تكلفة المنتج الأساسية</h3>
+                        <div class="fin-number">3,900 ر.س</div>
+                        <p>التكلفة الإجمالية للتصنيع الصناعي للوحدة</p>
+                    </div>
+                    <div class="fin-card">
+                        <h3>سعر البيع للشركة</h3>
+                        <div class="fin-number">3,900 ر.س</div>
+                        <p>سعر التوريد الأساسي لمرة واحدة</p>
+                    </div>
+                    <div class="fin-card">
+                        <h3>توفير في العمالة</h3>
+                        <div class="fin-number">100%</div>
+                        <p>إلغاء الحاجة لعمالة فحص EL متخصصة</p>
+                    </div>
+                    <div class="fin-card">
+                        <h3>انخفاض التكلفة الرأسمالية</h3>
+                        <div class="fin-number">96.5%</div>
+                        <p>انخفاض التكلفة الأولية مقارنة بأجهزة EL</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="revenue-projections">
+                <h3>مقارنة التكلفة مقابل الطرق التقليدية</h3>
+                <div class="chart-container" style="position: relative; height: 350px;">
+                    <canvas id="problemCostChart"></canvas>
+                </div>
+                <div class="scenarios-grid" style="margin-top: 32px;">
+                    <div class="scenario-card conservative">
+                        <h4>التكلفة الرأسمالية (EL التقليدي)</h4>
+                        <div class="scenario-details">
+                            <div class="scenario-item">
+                                <span>أجهزة متخصصة:</span>
+                                <span>112,500 ر.س</span>
+                            </div>
+                            <div class="scenario-item">
+                                <span>تدريب ومختبر:</span>
+                                <span>30,000 ر.س</span>
+                            </div>
+                            <div class="scenario-item">
+                                <span>إجمالي التكلفة الأولية:</span>
+                                <span>> 140,000 ر.س</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="scenario-card optimistic">
+                        <h4>التكلفة الرأسمالية (الماسح الذكي)</h4>
+                        <div class="scenario-details">
+                            <div class="scenario-item">
+                                <span>جهاز الماسح الذكي:</span>
+                                <span>3,900 ر.س</span>
+                            </div>
+                            <div class="scenario-item">
+                                <span>تكلفة الدمج (تقديرية):</span>
+                                <span>1,500 ر.س</span>
+                            </div>
+                            <div class="scenario-item">
+                                <span>إجمالي التكلفة الأولية:</span>
+                                <span>
+                                    < 6,000 ر.س</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="integration" class="section section--secondary">
+        <div class="container">
+            <h2 class="section-title">سهولة الدمج والموثوقية المستمرة</h2>
+
+            <div class="comparison-table-container">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>المعيار</th>
+                            <th>اختبار EL التقليدي</th>
+                            <th>الفحص اليدوي (البصري)</th>
+                            <th>الماسح الاهتزازي الذكي</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>دقة كشف العيوب</td>
+                            <td class="cost-high">95% (مكلف جداً)</td>
+                            <td class="cost-high">40% - 60% (عرضة للخطأ البشري)</td>
+                            <td class="cost-low"><strong>85% (أتمتة)</strong></td>
+                        </tr>
+                        <tr>
+                            <td>بساطة واجهة الاستخدام</td>
+                            <td>معقد (يتطلب متخصص)</td>
+                            <td>بسيط (لكن غير دقيق)</td>
+                            <td><strong>سهل جداً (إشارة OK/DEFECT)</strong></td>
+                        </tr>
+                        <tr>
+                            <td>سهولة الدمج في خطوط الإنتاج</td>
+                            <td>صعب (يحتاج عزل اللوح)</td>
+                            <td>جيد (لكن بطيء)</td>
+                            <td><strong>ممتاز (إخراج رقمي PLC Ready)</strong></td>
+                        </tr>
+                        <tr class="our-solution">
+                            <td><strong>نسبة خطأ التشغيل</strong></td>
+                            <td>مرتفعة (صيانة وإعداد)</td>
+                            <td>**مرتفعة جداً** (خطأ بشري)</td>
+                            <td class="cost-low">**منخفضة جداً** (مؤتمت)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="competitive-advantages">
+                <h3>نقاط القوة التقنية والتشغيلية</h3>
+                <div class="advantages-grid">
+                    <div class="advantage">
+                        <div class="advantage-icon">⚙️</div>
+                        <h4>نظام فحص آلي مؤتمت</h4>
+                        <p>القضاء التام على **التكلفة ونسبة الخطأ** الناتجة عن الفحص البشري اليدوي.</p>
+                    </div>
+                    <div class="advantage">
+                        <div class="advantage-icon">🔌</div>
+                        <h4>إخراج رقمي (PLC Ready)</h4>
+                        <p>جاهز للتوصيل الفوري مع نظام التحكم المنطقي المبرمج (PLC) الخاص بخط الإنتاج.</p>
+                    </div>
+                    <div class="advantage">
+                        <div class="advantage-icon">🎯</div>
+                        <h4>استمرارية وكفاءة (Continuous)</h4>
+                        <p>فحص متسلسل دون تأخير، يضمن أقصى قدر من الإنتاجية (Throughput).</p>
+                    </div>
+                    <div class="advantage">
+                        <div class="advantage-icon">🛡️</div>
+                        <h4>تصميم صناعي مُحصن</h4>
+                        <p>هيكل متين (IP67) ومكونات مصممة للعمل في بيئة المصنع القاسية.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">طلب عرض فني وتجربة النظام</h2>
+            <div class="contact-content">
+                <div class="contact-highlights">
+                    <h3>أتمتة عملية الفحص الآن</h3>
+                    <p>نظام الماسح الاهتزازي الذكي هو الحل التقني الذي يجمع بين دقة الكشف والتكاليف التشغيلية المنخفضة.
+                    </p>
+                    <div class="highlight">
+                        <div class="highlight-icon">📞</div>
+                        <span>للتواصل وطلب عرض فني مفصل</span>
+                    </div>
+                    <div class="highlight">
+                        <div class="highlight-icon">🏭</div>
+                        <span>دراسة جدوى لدمج النظام في خط إنتاجكم</span>
+                    </div>
+                    <div class="highlight">
+                        <div class="highlight-icon">⏱️</div>
+                        <span>عرض توضيحي لأداء النظام وقياسات الدقة</span>
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name" class="form-label">الاسم الكامل</label>
+                            <input type="text" id="name" name="name" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="company" class="form-label">اسم الشركة / المصنع</label>
+                            <input type="text" id="company" name="company" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">البريد الإلكتروني</label>
+                            <input type="email" id="email" name="email" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone" class="form-label">رقم الهاتف (اختياري)</label>
+                            <input type="tel" id="phone" name="phone" class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <label for="interest" class="form-label">نوع الطلب</label>
+                            <select id="interest" name="interest" class="form-control" required>
+                                <option value="" disabled selected>-- اختر نوع الطلب --</option>
+                                <option value="technical_demo">طلب عرض فني تجريبي</option>
+                                <option value="pricing_inquiry">استفسار عن التكلفة النهائية</option>
+                                <option value="integration_study">طلب دراسة دمج تقني</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">رسالة إضافية (اختياري)</label>
+                            <textarea id="message" name="message" class="form-control" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--full-width btn--lg">إرسال طلب العرض
+                            الفني</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="photo_2025-09-30_19-14-14.jpg" alt="الماسح الذكي" class="footer-icon">
+                    <span>صدى</span>
+                </div>
+                <p class="footer-text">نظام آلي متقدم لضمان جودة الألواح الشمسية وكفاءة خطوط الإنتاج</p>
+                <div class="footer-links">
+                    <p>© 2025 صدى. جميع الحقوق محفوظة.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div id="successModal" class="modal hidden">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>شكراً لك!</h3>
+                <button class="modal-close" onclick="closeModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>تم استلام طلب العرض الفني بنجاح. سيتواصل معكم فريقنا التقني لدراسة متطلبات الدمج وترتيب عرض عملي
+                    للنظام خلال 24 ساعة.</p>
+                <div class="modal-actions">
+                    <button class="btn btn--primary" onclick="closeModal()">حسناً!</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
